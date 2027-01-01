@@ -62,6 +62,6 @@
     }
   },
   "devDependencies": {
-    "@ffmpeg/ffmpeg": "^0.12.15"
+    "@ffmpeg/ffmpeg": "^0.13.0"
   }
 }
